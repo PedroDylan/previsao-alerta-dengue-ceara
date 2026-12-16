@@ -1,0 +1,16 @@
+﻿atributo,queda_macro_f1,desvio
+nivel_atual,0.1325,0.0042
+p_rt1,0.0913,0.0056
+casos,0.0458,0.0297
+casos_est,0.0436,0.0293
+p_inc100k,0.0243,0.0141
+umidmax,0.0239,0.0038
+Rt_lag1,0.0195,0.0038
+umidmax_lag1,0.0186,0.0018
+log_pop,0.0038,0.0018
+p_inc100k_lag3,0.0027,0.0016
+casos_est_lag3,0.0019,0.0019
+umidmax_lag4,0.0014,0.002
+casos_est_mm4,0.0011,0.0007
+umidmax_lag3,0.0009,0.0019
+umidmax_lag2,0.0007,0.0022

@@ -1,0 +1,7 @@
+﻿horizonte,modelo,macro_f1_mean,macro_f1_std,bal_acc_mean,bal_acc_std,recall_alerta_mean,recall_alerta_std,precisao_alerta_mean,precisao_alerta_std,f1_alerta_mean,f1_alerta_std
+1,LightGBM,0.864,0.005,0.88,0.008,0.772,0.015,0.706,0.008,0.737,0.011
+1,Random Forest,0.846,0.001,0.828,0.001,0.664,0.002,0.743,0.002,0.702,0.001
+2,LightGBM,0.766,0.001,0.761,0.001,0.537,0.002,0.559,0.002,0.548,0.001
+2,Random Forest,0.731,0.003,0.686,0.002,0.379,0.004,0.642,0.007,0.477,0.005
+4,LightGBM,0.686,0.004,0.693,0.008,0.408,0.018,0.38,0.011,0.394,0.008
+4,Random Forest,0.651,0.0,0.655,0.001,0.336,0.002,0.318,0.001,0.327,0.001

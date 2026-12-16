@@ -1,0 +1,25 @@
+﻿horizonte,modelo,conjunto,macro_f1,bal_acc,recall_alerta,precisao_alerta,f1_alerta
+1,Baseline (persistência),teste,0.866,0.866,0.742,0.739,0.74
+1,Regressão logística,teste,0.779,0.947,0.938,0.42,0.58
+1,Random Forest,teste,0.846,0.828,0.664,0.743,0.702
+1,LightGBM,teste,0.864,0.88,0.772,0.706,0.737
+2,Baseline (persistência),teste,0.784,0.784,0.583,0.581,0.582
+2,Regressão logística,teste,0.656,0.891,0.88,0.232,0.367
+2,Random Forest,teste,0.731,0.686,0.379,0.642,0.477
+2,LightGBM,teste,0.766,0.761,0.537,0.559,0.548
+4,Baseline (persistência),teste,0.712,0.713,0.445,0.442,0.443
+4,Regressão logística,teste,0.583,0.836,0.832,0.151,0.256
+4,Random Forest,teste,0.651,0.655,0.336,0.318,0.327
+4,LightGBM,teste,0.686,0.693,0.408,0.38,0.394
+1,Baseline (persistência),validação,0.895,0.895,0.8,0.801,0.801
+1,Regressão logística,validação,0.829,0.961,0.966,0.527,0.682
+1,Random Forest,validação,0.897,0.907,0.826,0.782,0.804
+1,LightGBM,validação,0.89,0.918,0.852,0.739,0.791
+2,Baseline (persistência),validação,0.832,0.832,0.681,0.678,0.68
+2,Regressão logística,validação,0.723,0.908,0.905,0.342,0.496
+2,Random Forest,validação,0.823,0.792,0.595,0.745,0.661
+2,LightGBM,validação,0.82,0.816,0.649,0.668,0.658
+4,Baseline (persistência),validação,0.754,0.755,0.535,0.529,0.532
+4,Regressão logística,validação,0.645,0.863,0.872,0.237,0.373
+4,Random Forest,validação,0.752,0.746,0.515,0.542,0.528
+4,LightGBM,validação,0.75,0.73,0.478,0.575,0.522

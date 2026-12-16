@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+projeto_dengue_ce/
+saidas_projeto.zip

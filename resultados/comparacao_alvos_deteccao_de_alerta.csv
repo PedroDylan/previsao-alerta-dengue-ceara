@@ -1,0 +1,25 @@
+﻿horizonte,modelo,recall_alerta,precisao_alerta,f1_alerta,alvo
+1,Baseline (persistência),0.742,0.739,0.74,binario
+1,Baseline (persistência),0.742,0.739,0.74,multiclasse
+1,Regressão logística,0.938,0.42,0.58,binario
+1,Regressão logística,0.928,0.449,0.606,multiclasse
+1,Random Forest,0.664,0.743,0.702,binario
+1,Random Forest,0.947,0.583,0.722,multiclasse
+1,LightGBM,0.772,0.706,0.737,binario
+1,LightGBM,0.876,0.606,0.716,multiclasse
+2,Baseline (persistência),0.583,0.581,0.582,binario
+2,Baseline (persistência),0.583,0.581,0.582,multiclasse
+2,Regressão logística,0.88,0.232,0.367,binario
+2,Regressão logística,0.817,0.129,0.222,multiclasse
+2,Random Forest,0.379,0.642,0.477,binario
+2,Random Forest,0.559,0.602,0.58,multiclasse
+2,LightGBM,0.537,0.559,0.548,binario
+2,LightGBM,0.602,0.516,0.556,multiclasse
+4,Baseline (persistência),0.445,0.442,0.443,binario
+4,Baseline (persistência),0.445,0.442,0.443,multiclasse
+4,Regressão logística,0.832,0.151,0.256,binario
+4,Regressão logística,0.775,0.104,0.183,multiclasse
+4,Random Forest,0.336,0.318,0.327,binario
+4,Random Forest,0.385,0.38,0.383,multiclasse
+4,LightGBM,0.408,0.38,0.394,binario
+4,LightGBM,0.567,0.304,0.396,multiclasse

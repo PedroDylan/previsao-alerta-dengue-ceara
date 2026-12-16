@@ -1,0 +1,4 @@
+﻿colunas_usadas,n_colunas,macro_f1_validacao,bal_acc_validacao,mae_ordinal
+todas as colunas da semana,7,0.726,0.845,0.116
+sem p_rt1,6,0.723,0.831,0.116
+sem p_rt1 e sem incidência/casos,3,0.437,0.474,0.265

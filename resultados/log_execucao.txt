@@ -1,0 +1,506 @@
+
+Execução iniciada em 07/12/2026 18:14:53, perfil 'completo'
+Pasta do projeto: projeto_dengue_ce
+184 municípios em CE
+{
+  "data_do_download_ou_cache": "2026-12-07T18:15:55",
+  "fonte": "https://info.dengue.mat.br/api/alertcity",
+  "doenca": "dengue",
+  "uf": "CE",
+  "anos": [
+    2015,
+    2025
+  ],
+  "versao_modelo_infodengue": [
+    "2023-08-20",
+    "2023-11-23",
+    "2023-12-17",
+    "2023-12-27",
+    "2024-01-11",
+    "2024-01-18",
+    "2024-01-25",
+    "2024-01-30",
+    "2024-02-06",
+    "2024-02-15",
+    "2024-02-20",
+    "2024-02-27",
+    "2024-03-04",
+    "2024-03-12",
+    "2024-03-18",
+    "2024-03-26",
+    "2024-04-01",
+    "2024-04-08",
+    "2024-04-14",
+    "2024-04-22",
+    "2024-04-28",
+    "2024-05-05",
+    "2024-05-12",
+    "2024-05-19",
+    "2024-05-26",
+    "2024-06-02",
+    "2024-06-10",
+    "2024-06-24",
+    "2024-06-30",
+    "2024-07-09",
+    "2024-07-15",
+    "2024-07-24",
+    "2024-07-29",
+    "2024-08-06",
+    "2024-08-13",
+    "2024-08-20",
+    "2024-08-27",
+    "2024-09-03",
+    "2024-09-12",
+    "2024-09-17",
+    "2024-09-23",
+    "2024-10-01",
+    "2024-10-08",
+    "2024-10-15",
+    "2024-10-22",
+    "2024-10-30",
+    "2024-11-05",
+    "2024-11-11",
+    "2024-11-19",
+    "2024-11-28",
+    "2024-12-02",
+    "2024-12-09",
+    "2024-12-16",
+    "2024-12-23",
+    "2024-12-
+Formato: (105616, 32)
+data_iniSE     SE  casos_est  casos_est_min  casos_est_max  casos    p_rt1  p_inc100k  Localidade_id  nivel                 id versao_modelo municipio_nome       Rt   pop   tempmin   umidmax  receptivo  transmissao  nivel_inc   umidmed   umidmin   tempmed   tempmax  casprov  casprov_est  casprov_est_min  casprov_est_max  casconf  notif_accum_year  geocode       data
+2025-12-28 202553        0.0              0              0      0 0.000000   0.000000              0      1 230030920255320788    2026-12-01       Acopiara  0.00000 44601 23.834229 80.193643          0            0          0 53.578514 31.940457 28.890000 34.570700        0          NaN              NaN              NaN      NaN              1657  2300309 2025-12-28
+2025-12-21 202552        0.0              0              0      0 0.000000   0.000000              0      1 230030920255220788    2026-12-01       Acopiara  0.00000 44601 23.248271 85.257314          0            0          0 62.194929 40.194686 27.326743 31.732900        0          NaN              NaN              NaN      NaN              1657  2300309 2025-12-21
+2025-12-14 202551        0.0              0              0      0 0.000000   0.000000              0      1 230030920255120788    2026-12-01       Acopiara  0.00000 44601 23.655471 79.267986          0            0          0 53.157257 32.460543 28.616529 33.838471        0          NaN              NaN              NaN      NaN              1657  2300309 2025-12-14
+2025-12-07 202550        0.0              0              0      0 0.000000   0.000000              0      1 230030920255020788    2026-12-01       Acopiara  0.00000 44601 23.898471 79.882000          0            0          0 51.891014 28.030400 28.900357 34.609829        0          NaN              NaN              NaN      NaN              1657  2300309 2025-12-07
+2025-11-30 202549        1.0              1              1      1 0.963179   2.242102              0      1 230030920254920788    2026-12-01       Acopiara 18.47582 44601 23.693414 80.800886          0            0          0 52.235943 29.895643 28.829471 34.296686        0          NaN              NaN              NaN      NaN              1657  2300309 2025-11-30
+
+
+Colunas disponíveis:
+data_iniSE, SE, casos_est, casos_est_min, casos_est_max, casos, p_rt1, p_inc100k, Localidade_id, nivel, id, versao_modelo, municipio_nome, Rt, pop, tempmin, umidmax, receptivo, transmissao, nivel_inc, umidmed, umidmin, tempmed, tempmax, casprov, casprov_est, casprov_est_min, casprov_est_max, casconf, notif_accum_year, geocode, data
+         n_semanas     inicio        fim  pop_mediana  pct_nivel_nulo   municipio
+geocode                                                                          
+2300101        574 2015-01-04 2025-12-28      11853.0             0.0     Abaiara
+2300150        574 2015-01-04 2025-12-28      15036.0             0.0     Acarape
+2300200        574 2015-01-04 2025-12-28      63104.0             0.0      Acaraú
+2300309        574 2015-01-04 2025-12-28      54481.0             0.0    Acopiara
+2300408        574 2015-01-04 2025-12-28      17493.0             0.0      Aiuaba
+2300507        574 2015-01-04 2025-12-28      11781.0             0.0  Alcântaras
+2300606        574 2015-01-04 2025-12-28       7650.0             0.0   Altaneira
+2300705        574 2015-01-04 2025-12-28      17196.0             0.0  Alto Santo
+
+
+Resumo da cobertura (semanas por município):
+count    184.0
+mean     574.0
+std        0.0
+min      574.0
+25%      574.0
+50%      574.0
+75%      574.0
+max      574.0
+
+Distribuição do alvo (nivel) em todos os dados:
+nivel
+1    0.8645
+2    0.0927
+3    0.0046
+4    0.0382
+Municípios no escopo: 184 de 184 com dados (184 no estado).
+Linhas no escopo: 105616
+Painel: 104144 linhas, 184 municípios, 2015-01-04 a 2025-11-02
+Colunas base mantidas: ['casos', 'casos_est', 'p_inc100k', 'Rt', 'p_rt1', 'tempmin', 'umidmax']
+Colunas descartadas por ausência: nenhuma
+36 atributos:
+ casos, casos_est, p_inc100k, Rt, p_rt1, tempmin, umidmax, casos_est_lag1, casos_est_lag2, casos_est_lag3, casos_est_lag4, p_inc100k_lag1, p_inc100k_lag2, p_inc100k_lag3, p_inc100k_lag4, Rt_lag1, Rt_lag2, Rt_lag3, Rt_lag4, tempmin_lag1, tempmin_lag2, tempmin_lag3, tempmin_lag4, umidmax_lag1, umidmax_lag2, umidmax_lag3, umidmax_lag4, casos_est_mm4, tempmin_mm4, umidmax_mm4, nivel_lag1, nivel_lag2, nivel_atual, sem_sin, sem_cos, log_pop
+k=1: treino= 66976 (2015-01-04 a 2021-12-19) | validação= 19136 | teste= 17480
+   distribuição do alvo (treino): {1: 0.877, 2: 0.078, 3: 0.005, 4: 0.04}
+k=2: treino= 66792 (2015-01-04 a 2021-12-12) | validação= 18952 | teste= 17296
+   distribuição do alvo (treino): {1: 0.877, 2: 0.078, 3: 0.005, 4: 0.04}
+k=4: treino= 66424 (2015-01-04 a 2021-11-28) | validação= 18584 | teste= 16928
+   distribuição do alvo (treino): {1: 0.876, 2: 0.079, 3: 0.004, 4: 0.04}
+ horizonte  treino  validacao  teste
+         1   66976      19136  17480
+         2   66792      18952  17296
+         4   66424      18584  16928
+
+
+Alvo multiclasse, horizonte k=1 semana(s)
+  Regressão logística  macro-F1 (CV no treino) = 0.597 | 67s | {'clf__C': 100}
+  Random Forest        macro-F1 (CV no treino) = 0.714 | 670s | {'clf__n_estimators': 600, 'clf__min_samples_leaf': 10, 'clf__max_features': 0.5, 'clf__max_depth': 16}
+  LightGBM             macro-F1 (CV no treino) = 0.707 | 286s | {'clf__subsample': 1.0, 'clf__reg_lambda': 1.0, 'clf__num_leaves': 127, 'clf__n_estimators': 150, 'clf__min_child_samples': 20, 'clf__learning_rate': 0.02, 'clf__colsample_bytree': 0.8}
+
+Alvo multiclasse, horizonte k=2 semana(s)
+  Regressão logística  macro-F1 (CV no treino) = 0.482 | 39s | {'clf__C': 0.03}
+  Random Forest        macro-F1 (CV no treino) = 0.559 | 796s | {'clf__n_estimators': 400, 'clf__min_samples_leaf': 5, 'clf__max_features': 0.7, 'clf__max_depth': 24}
+  LightGBM             macro-F1 (CV no treino) = 0.562 | 218s | {'clf__subsample': 1.0, 'clf__reg_lambda': 1.0, 'clf__num_leaves': 63, 'clf__n_estimators': 150, 'clf__min_child_samples': 100, 'clf__learning_rate': 0.1, 'clf__colsample_bytree': 0.8}
+
+Alvo multiclasse, horizonte k=4 semana(s)
+  Regressão logística  macro-F1 (CV no treino) = 0.392 | 26s | {'clf__C': 0.001}
+  Random Forest        macro-F1 (CV no treino) = 0.481 | 880s | {'clf__n_estimators': 400, 'clf__min_samples_leaf': 5, 'clf__max_features': 0.7, 'clf__max_depth': 24}
+  LightGBM             macro-F1 (CV no treino) = 0.477 | 285s | {'clf__subsample': 1.0, 'clf__reg_lambda': 10.0, 'clf__num_leaves': 127, 'clf__n_estimators': 150, 'clf__min_child_samples': 50, 'clf__learning_rate': 0.05, 'clf__colsample_bytree': 0.8}
+
+Alvo binario, horizonte k=1 semana(s)
+  Regressão logística  macro-F1 (CV no treino) = 0.815 | 11s | {'clf__C': 0.001}
+  Random Forest        macro-F1 (CV no treino) = 0.870 | 383s | {'clf__n_estimators': 600, 'clf__min_samples_leaf': 2, 'clf__max_features': 'sqrt', 'clf__max_depth': 24}
+  LightGBM             macro-F1 (CV no treino) = 0.870 | 83s | {'clf__subsample': 0.7, 'clf__reg_lambda': 1.0, 'clf__num_leaves': 127, 'clf__n_estimators': 300, 'clf__min_child_samples': 10, 'clf__learning_rate': 0.2, 'clf__colsample_bytree': 0.8}
+
+Alvo binario, horizonte k=2 semana(s)
+  Regressão logística  macro-F1 (CV no treino) = 0.704 | 9s | {'clf__C': 0.001}
+  Random Forest        macro-F1 (CV no treino) = 0.779 | 526s | {'clf__n_estimators': 600, 'clf__min_samples_leaf': 2, 'clf__max_features': 'sqrt', 'clf__max_depth': 24}
+  LightGBM             macro-F1 (CV no treino) = 0.774 | 78s | {'clf__subsample': 0.7, 'clf__reg_lambda': 1.0, 'clf__num_leaves': 127, 'clf__n_estimators': 300, 'clf__min_child_samples': 10, 'clf__learning_rate': 0.2, 'clf__colsample_bytree': 0.8}
+
+Alvo binario, horizonte k=4 semana(s)
+  Regressão logística  macro-F1 (CV no treino) = 0.622 | 11s | {'clf__C': 0.001}
+  Random Forest        macro-F1 (CV no treino) = 0.718 | 688s | {'clf__n_estimators': 400, 'clf__min_samples_leaf': 5, 'clf__max_features': 0.7, 'clf__max_depth': 24}
+  LightGBM             macro-F1 (CV no treino) = 0.704 | 135s | {'clf__subsample': 0.7, 'clf__reg_lambda': 1.0, 'clf__num_leaves': 127, 'clf__n_estimators': 300, 'clf__min_child_samples': 10, 'clf__learning_rate': 0.2, 'clf__colsample_bytree': 0.8}
+
+Experimentos concluídos em 88.0 minutos desde o início da execução.
+       alvo  horizonte              modelo  macro_f1_cv                                                                                                                                                                            hiperparametros                                                                                                            na_borda_da_grade
+multiclasse          1 Regressão logística        0.597                                                                                                                                                                            {"clf__C": 100}                                                                                                 C=100 (maior valor da grade)
+multiclasse          1       Random Forest        0.714                                                                                    {"clf__n_estimators": 600, "clf__min_samples_leaf": 10, "clf__max_features": 0.5, "clf__max_depth": 16}                                                                                                                       nenhum
+multiclasse          1            LightGBM        0.707  {"clf__subsample": 1.0, "clf__reg_lambda": 1.0, "clf__num_leaves": 127, "clf__n_estimators": 150, "clf__min_child_samples": 20, "clf__learning_rate": 0.02, "clf__colsample_bytree": 0.8}    n_estimators=150 (menor valor da grade); learning_rate=0.02 (menor valor da grade); num_leaves=127 (maior valor da grade)
+multiclasse          2 Regressão logística        0.482                                                                                                                                                                           {"clf__C": 0.03}                                                                                                                       nenhum
+multiclasse          2       Random Forest        0.559                                                                                     {"clf__n_estimators": 400, "clf__min_samples_leaf": 5, "clf__max_features": 0.7, "clf__max_depth": 24}                                                 max_depth=24 (maior valor da grade); max_features=0.7 (maior valor da grade)
+multiclasse          2            LightGBM        0.562   {"clf__subsample": 1.0, "clf__reg_lambda": 1.0, "clf__num_leaves": 63, "clf__n_estimators": 150, "clf__min_child_samples": 100, "clf__learning_rate": 0.1, "clf__colsample_bytree": 0.8}                                        n_estimators=150 (menor valor da grade); min_child_samples=100 (maior valor da grade)
+multiclasse          4 Regressão logística        0.392                                                                                                                                                                          {"clf__C": 0.001}                                                                                               C=0.001 (menor valor da grade)
+multiclasse          4       Random Forest        0.481                                                                                     {"clf__n_estimators": 400, "clf__min_samples_leaf": 5, "clf__max_features": 0.7, "clf__max_depth": 24}                                                 max_depth=24 (maior valor da grade); max_features=0.7 (maior valor da grade)
+multiclasse          4            LightGBM        0.477 {"clf__subsample": 1.0, "clf__reg_lambda": 10.0, "clf__num_leaves": 127, "clf__n_estimators": 150, "clf__min_child_samples": 50, "clf__learning_rate": 0.05, "clf__colsample_bytree": 0.8}       n_estimators=150 (menor valor da grade); num_leaves=127 (maior valor da grade); reg_lambda=10.0 (maior valor da grade)
+    binario          1 Regressão logística        0.815                                                                                                                                                                          {"clf__C": 0.001}                                                                                               C=0.001 (menor valor da grade)
+    binario          1       Random Forest        0.870                                                                                  {"clf__n_estimators": 600, "clf__min_samples_leaf": 2, "clf__max_features": "sqrt", "clf__max_depth": 24}                                                                                          max_depth=24 (maior valor da grade)
+    binario          1            LightGBM        0.870   {"clf__subsample": 0.7, "clf__reg_lambda": 1.0, "clf__num_leaves": 127, "clf__n_estimators": 300, "clf__min_child_samples": 10, "clf__learning_rate": 0.2, "clf__colsample_bytree": 0.8} learning_rate=0.2 (maior valor da grade); num_leaves=127 (maior valor da grade); min_child_samples=10 (menor valor da grade)
+    binario          2 Regressão logística        0.704                                                                                                                                                                          {"clf__C": 0.001}                                                                                               C=0.001 (menor valor da grade)
+    binario          2       Random Forest        0.779                                                                                  {"clf__n_estimators": 600, "clf__min_samples_leaf": 2, "clf__max_features": "sqrt", "clf__max_depth": 24}                                                                                          max_depth=24 (maior valor da grade)
+    binario          2            LightGBM        0.774   {"clf__subsample": 0.7, "clf__reg_lambda": 1.0, "clf__num_leaves": 127, "clf__n_estimators": 300, "clf__min_child_samples": 10, "clf__learning_rate": 0.2, "clf__colsample_bytree": 0.8} learning_rate=0.2 (maior valor da grade); num_leaves=127 (maior valor da grade); min_child_samples=10 (menor valor da grade)
+    binario          4 Regressão logística        0.622                                                                                                                                                                          {"clf__C": 0.001}                                                                                               C=0.001 (menor valor da grade)
+    binario          4       Random Forest        0.718                                                                                     {"clf__n_estimators": 400, "clf__min_samples_leaf": 5, "clf__max_features": 0.7, "clf__max_depth": 24}                                                 max_depth=24 (maior valor da grade); max_features=0.7 (maior valor da grade)
+    binario          4            LightGBM        0.704   {"clf__subsample": 0.7, "clf__reg_lambda": 1.0, "clf__num_leaves": 127, "clf__n_estimators": 300, "clf__min_child_samples": 10, "clf__learning_rate": 0.2, "clf__colsample_bytree": 0.8} learning_rate=0.2 (maior valor da grade); num_leaves=127 (maior valor da grade); min_child_samples=10 (menor valor da grade)
+
+
+16 de 18 escolhas têm algum hiperparâmetro em uma borda da grade.
+
+Alvo multiclasse: resultados na validação (usada para escolher o modelo)
+                                   macro_f1  bal_acc  recall_alerta  precisao_alerta  f1_alerta  mae_ordinal
+horizonte modelo                                                                                            
+1         Baseline (persistência)     0.707    0.706          0.800            0.801      0.801        0.087
+          Regressão logística         0.664    0.869          0.950            0.544      0.691        0.154
+          Random Forest               0.748    0.885          0.959            0.651      0.776        0.097
+          LightGBM                    0.744    0.854          0.940            0.654      0.772        0.096
+2         Baseline (persistência)     0.596    0.597          0.681            0.678      0.680        0.145
+          Regressão logística         0.527    0.658          0.786            0.230      0.356        0.357
+          Random Forest               0.626    0.645          0.710            0.648      0.677        0.141
+          LightGBM                    0.632    0.645          0.706            0.610      0.655        0.149
+4         Baseline (persistência)     0.488    0.490          0.535            0.529      0.532        0.219
+          Regressão logística         0.445    0.604          0.703            0.199      0.310        0.464
+          Random Forest               0.556    0.554          0.558            0.539      0.548        0.201
+          LightGBM                    0.529    0.569          0.598            0.427      0.498        0.244
+
+
+Alvo multiclasse: resultados no teste (avaliação final)
+                                   macro_f1  bal_acc  recall_alerta  precisao_alerta  f1_alerta  mae_ordinal
+horizonte modelo                                                                                            
+1         Baseline (persistência)     0.712    0.713          0.742            0.739      0.740        0.078
+          Regressão logística         0.671    0.884          0.928            0.449      0.606        0.137
+          Random Forest               0.750    0.910          0.947            0.583      0.722        0.082
+          LightGBM                    0.737    0.840          0.876            0.606      0.716        0.079
+2         Baseline (persistência)     0.588    0.589          0.583            0.581      0.582        0.135
+          Regressão logística         0.518    0.692          0.817            0.129      0.222        0.394
+          Random Forest               0.625    0.632          0.559            0.602      0.580        0.130
+          LightGBM                    0.603    0.629          0.602            0.516      0.556        0.143
+4         Baseline (persistência)     0.494    0.495          0.445            0.442      0.443        0.203
+          Regressão logística         0.423    0.613          0.775            0.104      0.183        0.532
+          Random Forest               0.507    0.511          0.385            0.380      0.383        0.204
+          LightGBM                    0.489    0.555          0.567            0.304      0.396        0.256
+
+
+Alvo multiclasse: média e desvio entre sementes no teste
+                         macro_f1_mean  macro_f1_std  bal_acc_mean  bal_acc_std  recall_alerta_mean  recall_alerta_std  precisao_alerta_mean  precisao_alerta_std  f1_alerta_mean  f1_alerta_std  mae_ordinal_mean  mae_ordinal_std
+horizonte modelo                                                                                                                                                                                                                   
+1         LightGBM               0.737         0.002         0.840        0.005               0.876              0.004                 0.606                0.003           0.716          0.001             0.079            0.001
+          Random Forest          0.750         0.001         0.910        0.004               0.947              0.002                 0.583                0.002           0.722          0.002             0.082            0.000
+2         LightGBM               0.603         0.002         0.629        0.003               0.602              0.015                 0.516                0.003           0.556          0.008             0.143            0.001
+          Random Forest          0.625         0.005         0.632        0.005               0.559              0.007                 0.602                0.001           0.580          0.004             0.130            0.000
+4         LightGBM               0.489         0.002         0.555        0.003               0.567              0.006                 0.304                0.006           0.396          0.004             0.256            0.003
+          Random Forest          0.507         0.001         0.511        0.001               0.385              0.006                 0.380                0.001           0.383          0.002             0.204            0.002
+
+
+Alvo multiclasse: melhor modelo por horizonte (pela validação): {1: 'Random Forest', 2: 'LightGBM', 4: 'Random Forest'}
+
+Alvo multiclasse: métricas por ano de teste
+ horizonte  ano                  modelo    n  macro_f1  bal_acc  recall_alerta  precisao_alerta  f1_alerta  mae_ordinal
+         1 2024 Baseline (persistência) 9568     0.719    0.720          0.742            0.738      0.740        0.094
+         1 2024           Random Forest 9568     0.759    0.912          0.950            0.605      0.739        0.091
+         1 2025 Baseline (persistência) 7912     0.695    0.695          0.741            0.741      0.741        0.058
+         1 2025           Random Forest 7912     0.731    0.907          0.939            0.533      0.680        0.071
+         2 2024 Baseline (persistência) 9568     0.597    0.598          0.588            0.585      0.586        0.165
+         2 2024                LightGBM 9568     0.630    0.637          0.592            0.566      0.579        0.154
+         2 2025 Baseline (persistência) 7728     0.564    0.565          0.568            0.568      0.568        0.099
+         2 2025                LightGBM 7728     0.548    0.618          0.623            0.419      0.501        0.131
+         4 2024 Baseline (persistência) 9568     0.493    0.493          0.442            0.441      0.442        0.251
+         4 2024           Random Forest 9568     0.525    0.519          0.421            0.413      0.417        0.228
+         4 2025 Baseline (persistência) 7360     0.489    0.492          0.454            0.444      0.449        0.141
+         4 2025           Random Forest 7360     0.465    0.489          0.305            0.283      0.294        0.171
+
+
+Alvo binario: resultados na validação (usada para escolher o modelo)
+                                   macro_f1  bal_acc  recall_alerta  precisao_alerta  f1_alerta
+horizonte modelo                                                                               
+1         Baseline (persistência)     0.895    0.895          0.800            0.801      0.801
+          Regressão logística         0.829    0.961          0.966            0.527      0.682
+          Random Forest               0.897    0.907          0.826            0.782      0.804
+          LightGBM                    0.890    0.918          0.852            0.739      0.791
+2         Baseline (persistência)     0.832    0.832          0.681            0.678      0.680
+          Regressão logística         0.723    0.908          0.905            0.342      0.496
+          Random Forest               0.823    0.792          0.595            0.745      0.661
+          LightGBM                    0.820    0.816          0.649            0.668      0.658
+4         Baseline (persistência)     0.754    0.755          0.535            0.529      0.532
+          Regressão logística         0.645    0.863          0.872            0.237      0.373
+          Random Forest               0.752    0.746          0.515            0.542      0.528
+          LightGBM                    0.750    0.730          0.478            0.575      0.522
+
+
+Alvo binario: resultados no teste (avaliação final)
+                                   macro_f1  bal_acc  recall_alerta  precisao_alerta  f1_alerta
+horizonte modelo                                                                               
+1         Baseline (persistência)     0.866    0.866          0.742            0.739      0.740
+          Regressão logística         0.779    0.947          0.938            0.420      0.580
+          Random Forest               0.846    0.828          0.664            0.743      0.702
+          LightGBM                    0.864    0.880          0.772            0.706      0.737
+2         Baseline (persistência)     0.784    0.784          0.583            0.581      0.582
+          Regressão logística         0.656    0.891          0.880            0.232      0.367
+          Random Forest               0.731    0.686          0.379            0.642      0.477
+          LightGBM                    0.766    0.761          0.537            0.559      0.548
+4         Baseline (persistência)     0.712    0.713          0.445            0.442      0.443
+          Regressão logística         0.583    0.836          0.832            0.151      0.256
+          Random Forest               0.651    0.655          0.336            0.318      0.327
+          LightGBM                    0.686    0.693          0.408            0.380      0.394
+
+
+Alvo binario: média e desvio entre sementes no teste
+                         macro_f1_mean  macro_f1_std  bal_acc_mean  bal_acc_std  recall_alerta_mean  recall_alerta_std  precisao_alerta_mean  precisao_alerta_std  f1_alerta_mean  f1_alerta_std
+horizonte modelo                                                                                                                                                                                
+1         LightGBM               0.864         0.005         0.880        0.008               0.772              0.015                 0.706                0.008           0.737          0.011
+          Random Forest          0.846         0.001         0.828        0.001               0.664              0.002                 0.743                0.002           0.702          0.001
+2         LightGBM               0.766         0.001         0.761        0.001               0.537              0.002                 0.559                0.002           0.548          0.001
+          Random Forest          0.731         0.003         0.686        0.002               0.379              0.004                 0.642                0.007           0.477          0.005
+4         LightGBM               0.686         0.004         0.693        0.008               0.408              0.018                 0.380                0.011           0.394          0.008
+          Random Forest          0.651         0.000         0.655        0.001               0.336              0.002                 0.318                0.001           0.327          0.001
+
+
+Alvo binario: melhor modelo por horizonte (pela validação): {1: 'Random Forest', 2: 'Random Forest', 4: 'Random Forest'}
+
+Alvo binario: métricas por ano de teste
+ horizonte  ano                  modelo    n  macro_f1  bal_acc  recall_alerta  precisao_alerta  f1_alerta
+         1 2024 Baseline (persistência) 9568     0.864    0.865          0.742            0.738      0.740
+         1 2024           Random Forest 9568     0.853    0.838          0.687            0.751      0.718
+         1 2025 Baseline (persistência) 7912     0.868    0.868          0.741            0.741      0.741
+         1 2025           Random Forest 7912     0.827    0.801          0.605            0.724      0.659
+         2 2024 Baseline (persistência) 9568     0.784    0.784          0.588            0.585      0.586
+         2 2024           Random Forest 9568     0.756    0.714          0.438            0.670      0.530
+         2 2025 Baseline (persistência) 7728     0.780    0.780          0.568            0.568      0.568
+         2 2025           Random Forest 7728     0.651    0.608          0.219            0.542      0.312
+         4 2024 Baseline (persistência) 9568     0.708    0.708          0.442            0.441      0.442
+         4 2024           Random Forest 9568     0.666    0.676          0.385            0.345      0.364
+         4 2025 Baseline (persistência) 7360     0.719    0.721          0.454            0.444      0.449
+         4 2025           Random Forest 7360     0.590    0.582          0.177            0.216      0.195
+
+Detecção de alertas no teste, por alvo:
+ horizonte                  modelo  recall_alerta  precisao_alerta  f1_alerta        alvo
+         1 Baseline (persistência)          0.742            0.739      0.740     binario
+         1 Baseline (persistência)          0.742            0.739      0.740 multiclasse
+         1     Regressão logística          0.938            0.420      0.580     binario
+         1     Regressão logística          0.928            0.449      0.606 multiclasse
+         1           Random Forest          0.664            0.743      0.702     binario
+         1           Random Forest          0.947            0.583      0.722 multiclasse
+         1                LightGBM          0.772            0.706      0.737     binario
+         1                LightGBM          0.876            0.606      0.716 multiclasse
+         2 Baseline (persistência)          0.583            0.581      0.582     binario
+         2 Baseline (persistência)          0.583            0.581      0.582 multiclasse
+         2     Regressão logística          0.880            0.232      0.367     binario
+         2     Regressão logística          0.817            0.129      0.222 multiclasse
+         2           Random Forest          0.379            0.642      0.477     binario
+         2           Random Forest          0.559            0.602      0.580 multiclasse
+         2                LightGBM          0.537            0.559      0.548     binario
+         2                LightGBM          0.602            0.516      0.556 multiclasse
+         4 Baseline (persistência)          0.445            0.442      0.443     binario
+         4 Baseline (persistência)          0.445            0.442      0.443 multiclasse
+         4     Regressão logística          0.832            0.151      0.256     binario
+         4     Regressão logística          0.775            0.104      0.183 multiclasse
+         4           Random Forest          0.336            0.318      0.327     binario
+         4           Random Forest          0.385            0.380      0.383 multiclasse
+         4                LightGBM          0.408            0.380      0.394     binario
+         4                LightGBM          0.567            0.304      0.396 multiclasse
+
+Reprodução do nível da própria semana (k = 0), na validação:
+                  colunas_usadas  n_colunas  macro_f1_validacao  bal_acc_validacao  mae_ordinal
+      todas as colunas da semana          7               0.726              0.845        0.116
+                       sem p_rt1          6               0.723              0.831        0.116
+sem p_rt1 e sem incidência/casos          3               0.437              0.474        0.265
+
+
+Ablação, k=1, modelo Random Forest
+  completo                                 macro-F1 = 0.751 | recall do alerta = 0.948 | 231s
+  sem p_rt1                                macro-F1 = 0.747 | recall do alerta = 0.924 | 196s
+  sem níveis passados                      macro-F1 = 0.723 | recall do alerta = 0.888 | 176s
+  sem p_rt1 e sem níveis passados          macro-F1 = 0.724 | recall do alerta = 0.859 | 171s
+  só clima, sazonalidade e população       macro-F1 = 0.414 | recall do alerta = 0.116 | 145s
+
+Ablação, k=2, modelo LightGBM
+  completo                                 macro-F1 = 0.604 | recall do alerta = 0.609 | 28s
+  sem p_rt1                                macro-F1 = 0.597 | recall do alerta = 0.608 | 26s
+  sem níveis passados                      macro-F1 = 0.600 | recall do alerta = 0.583 | 25s
+  sem p_rt1 e sem níveis passados          macro-F1 = 0.593 | recall do alerta = 0.612 | 28s
+  só clima, sazonalidade e população       macro-F1 = 0.389 | recall do alerta = 0.178 | 18s
+
+Ablação, k=4, modelo Random Forest
+  completo                                 macro-F1 = 0.508 | recall do alerta = 0.387 | 249s
+  sem p_rt1                                macro-F1 = 0.509 | recall do alerta = 0.384 | 233s
+  sem níveis passados                      macro-F1 = 0.507 | recall do alerta = 0.384 | 241s
+  sem p_rt1 e sem níveis passados          macro-F1 = 0.506 | recall do alerta = 0.384 | 257s
+  só clima, sazonalidade e população       macro-F1 = 0.385 | recall do alerta = 0.146 | 118s
+
+Ablação no teste (média entre sementes):
+ horizonte                  modelo                           variante  n_atributos  macro_f1  bal_acc  recall_alerta  precisao_alerta  f1_alerta  mae_ordinal  desvio_macro_f1  dif_macro_f1_vs_completo
+         1 Baseline (persistência)                       persistência            0     0.712    0.713          0.742            0.739      0.740        0.078            0.000                    -0.039
+         1           Random Forest                           completo           36     0.751    0.913          0.948            0.584      0.723        0.082            0.000                     0.000
+         1           Random Forest                          sem p_rt1           35     0.747    0.880          0.924            0.598      0.727        0.080            0.001                    -0.004
+         1           Random Forest                sem níveis passados           33     0.723    0.871          0.888            0.530      0.664        0.097            0.000                    -0.028
+         1           Random Forest    sem p_rt1 e sem níveis passados           32     0.724    0.843          0.859            0.548      0.669        0.095            0.000                    -0.027
+         1           Random Forest só clima, sazonalidade e população           15     0.414    0.452          0.116            0.112      0.114        0.307            0.001                    -0.337
+         2 Baseline (persistência)                       persistência            0     0.588    0.589          0.583            0.581      0.582        0.135            0.000                    -0.015
+         2                LightGBM                           completo           36     0.604    0.631          0.609            0.518      0.560        0.143            0.002                     0.000
+         2                LightGBM                          sem p_rt1           35     0.597    0.628          0.608            0.506      0.552        0.145            0.001                    -0.006
+         2                LightGBM                sem níveis passados           33     0.600    0.623          0.583            0.503      0.540        0.148            0.005                    -0.004
+         2                LightGBM    sem p_rt1 e sem níveis passados           32     0.593    0.626          0.612            0.490      0.544        0.150            0.004                    -0.010
+         2                LightGBM só clima, sazonalidade e população           15     0.389    0.401          0.178            0.080      0.110        0.372            0.003                    -0.215
+         4 Baseline (persistência)                       persistência            0     0.494    0.495          0.445            0.442      0.443        0.203            0.000                    -0.014
+         4           Random Forest                           completo           36     0.508    0.512          0.387            0.380      0.383        0.203            0.001                     0.000
+         4           Random Forest                          sem p_rt1           35     0.509    0.512          0.384            0.390      0.387        0.203            0.001                     0.001
+         4           Random Forest                sem níveis passados           33     0.507    0.511          0.384            0.379      0.381        0.205            0.001                    -0.001
+         4           Random Forest    sem p_rt1 e sem níveis passados           32     0.506    0.510          0.384            0.377      0.380        0.205            0.001                    -0.001
+         4           Random Forest só clima, sazonalidade e população           15     0.385    0.379          0.146            0.123      0.134        0.294            0.001                    -0.122
+
+      atributo  queda_macro_f1  desvio
+   nivel_atual          0.1325  0.0042
+         p_rt1          0.0913  0.0056
+         casos          0.0458  0.0297
+     casos_est          0.0436  0.0293
+     p_inc100k          0.0243  0.0141
+       umidmax          0.0239  0.0038
+       Rt_lag1          0.0195  0.0038
+  umidmax_lag1          0.0186  0.0018
+       log_pop          0.0038  0.0018
+p_inc100k_lag3          0.0027  0.0016
+casos_est_lag3          0.0019  0.0019
+  umidmax_lag4          0.0014  0.0020
+ casos_est_mm4          0.0011  0.0007
+  umidmax_lag3          0.0009  0.0019
+  umidmax_lag2          0.0007  0.0022
+
+Distribuição exata do alvo (todos os dados):
+       semanas    pct
+nivel                
+1        91309  86.45
+2         9789   9.27
+3          488   0.46
+4         4030   3.82
+
+
+Tamanho dos conjuntos e classes do alvo multiclasse, por horizonte:
+
+k=1: treino=66976 | validação=19136 | teste=17480
+      treino  validação  teste
+alvo                          
+1      58737      16057  14516
+2       5234       2148   2395
+3        303         96     83
+4       2702        835    486
+
+k=2: treino=66792 | validação=18952 | teste=17296
+      treino  validação  teste
+alvo                          
+1      58560      15880  14342
+2       5233       2146   2386
+3        302         93     82
+4       2697        833    486
+
+k=4: treino=66424 | validação=18584 | teste=16928
+      treino  validação  teste
+alvo                          
+1      58209      15593  13994
+2       5232       2071   2370
+3        298         92     80
+4       2685        828    484
+
+Ausentes de clima (tempmin):
+Proporção de ausentes por ano:
+ano
+2015    0.000
+2016    0.001
+2017    0.186
+2018    0.000
+2019    0.000
+2020    0.077
+2021    0.000
+2022    0.000
+2023    0.000
+2024    0.000
+2025    0.000
+Municípios com pelo menos uma semana sem tempmin: 183
+Execução concluída em 127.4 minutos (perfil 'completo').
+
+Hiperparâmetros escolhidos:
+  alvo=multiclasse | k=1 | Regressão logística: {'clf__C': 100}
+  alvo=multiclasse | k=1 | Random Forest: {'clf__n_estimators': 600, 'clf__min_samples_leaf': 10, 'clf__max_features': 0.5, 'clf__max_depth': 16}
+  alvo=multiclasse | k=1 | LightGBM: {'clf__subsample': 1.0, 'clf__reg_lambda': 1.0, 'clf__num_leaves': 127, 'clf__n_estimators': 150, 'clf__min_child_samples': 20, 'clf__learning_rate': 0.02, 'clf__colsample_bytree': 0.8}
+  alvo=multiclasse | k=2 | Regressão logística: {'clf__C': 0.03}
+  alvo=multiclasse | k=2 | Random Forest: {'clf__n_estimators': 400, 'clf__min_samples_leaf': 5, 'clf__max_features': 0.7, 'clf__max_depth': 24}
+  alvo=multiclasse | k=2 | LightGBM: {'clf__subsample': 1.0, 'clf__reg_lambda': 1.0, 'clf__num_leaves': 63, 'clf__n_estimators': 150, 'clf__min_child_samples': 100, 'clf__learning_rate': 0.1, 'clf__colsample_bytree': 0.8}
+  alvo=multiclasse | k=4 | Regressão logística: {'clf__C': 0.001}
+  alvo=multiclasse | k=4 | Random Forest: {'clf__n_estimators': 400, 'clf__min_samples_leaf': 5, 'clf__max_features': 0.7, 'clf__max_depth': 24}
+  alvo=multiclasse | k=4 | LightGBM: {'clf__subsample': 1.0, 'clf__reg_lambda': 10.0, 'clf__num_leaves': 127, 'clf__n_estimators': 150, 'clf__min_child_samples': 50, 'clf__learning_rate': 0.05, 'clf__colsample_bytree': 0.8}
+  alvo=binario | k=1 | Regressão logística: {'clf__C': 0.001}
+  alvo=binario | k=1 | Random Forest: {'clf__n_estimators': 600, 'clf__min_samples_leaf': 2, 'clf__max_features': 'sqrt', 'clf__max_depth': 24}
+  alvo=binario | k=1 | LightGBM: {'clf__subsample': 0.7, 'clf__reg_lambda': 1.0, 'clf__num_leaves': 127, 'clf__n_estimators': 300, 'clf__min_child_samples': 10, 'clf__learning_rate': 0.2, 'clf__colsample_bytree': 0.8}
+  alvo=binario | k=2 | Regressão logística: {'clf__C': 0.001}
+  alvo=binario | k=2 | Random Forest: {'clf__n_estimators': 600, 'clf__min_samples_leaf': 2, 'clf__max_features': 'sqrt', 'clf__max_depth': 24}
+  alvo=binario | k=2 | LightGBM: {'clf__subsample': 0.7, 'clf__reg_lambda': 1.0, 'clf__num_leaves': 127, 'clf__n_estimators': 300, 'clf__min_child_samples': 10, 'clf__learning_rate': 0.2, 'clf__colsample_bytree': 0.8}
+  alvo=binario | k=4 | Regressão logística: {'clf__C': 0.001}
+  alvo=binario | k=4 | Random Forest: {'clf__n_estimators': 400, 'clf__min_samples_leaf': 5, 'clf__max_features': 0.7, 'clf__max_depth': 24}
+  alvo=binario | k=4 | LightGBM: {'clf__subsample': 0.7, 'clf__reg_lambda': 1.0, 'clf__num_leaves': 127, 'clf__n_estimators': 300, 'clf__min_child_samples': 10, 'clf__learning_rate': 0.2, 'clf__colsample_bytree': 0.8}
+
+Arquivos gerados em projeto_dengue_ce
+ - figuras\01_exploracao.png
+ - figuras\02_serie_exemplo.png
+ - figuras\03_metricas_por_horizonte_binario.png
+ - figuras\03_metricas_por_horizonte_multiclasse.png
+ - figuras\04_matrizes_confusao_binario.png
+ - figuras\04_matrizes_confusao_multiclasse.png
+ - figuras\05_comparacao_alvos.png
+ - figuras\06_ablacao_p_rt1.png
+ - figuras\07_importancia.png
+ - resultados\ablacao_p_rt1.csv
+ - resultados\amostra_dados.csv
+ - resultados\ausentes_tempmin_por_ano.csv
+ - resultados\cache_busca.json
+ - resultados\circularidade_referencia_k0.csv
+ - resultados\classes_por_conjunto.csv
+ - resultados\cobertura_municipios.csv
+ - resultados\comparacao_alvos_deteccao_de_alerta.csv
+ - resultados\distribuicao_exata_do_alvo.csv
+ - resultados\hiperparametros_escolhidos.csv
+ - resultados\importancia_variaveis.csv
+ - resultados\importancia_variaveis_top15.csv
+ - resultados\log_execucao.txt
+ - resultados\manifesto_download.json
+ - resultados\metricas_por_ano_teste_binario.csv
+ - resultados\metricas_por_ano_teste_multiclasse.csv
+ - resultados\resultados_completos_binario.csv
+ - resultados\resultados_completos_multiclasse.csv
+ - resultados\resumo_metricas_binario.csv
+ - resultados\resumo_metricas_multiclasse.csv
+ - resultados\tamanho_dos_conjuntos.csv
+ - resultados\variacao_entre_sementes_binario.csv
+ - resultados\variacao_entre_sementes_multiclasse.csv
+
+Tudo reunido em projeto_dengue_ce\saidas_projeto.zip (0.6 MB)
