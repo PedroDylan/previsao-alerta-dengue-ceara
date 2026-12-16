@@ -102,3 +102,8 @@ Tudo o que o código produz é salvo na pasta `projeto_dengue_ce/`: tabelas em `
 - `figuras/`: gráficos gerados na execução completa.
 - `resultados/`: tabelas em CSV, o log da execução (`log_execucao.txt`) e o manifesto do download.
 - `requirements.txt`: pacotes usados.
+
+## Autores
+
+- Pedro Dylan ([@PedroDylan](https://github.com/PedroDylan))
+- Licia Barreto ([@LiciaBarreto23](https://github.com/LiciaBarreto23))
